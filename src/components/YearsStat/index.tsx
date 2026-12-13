@@ -2,13 +2,16 @@ import { useMemo } from 'react';
 import YearStat from '@/components/YearStat';
 import useActivities from '@/hooks/useActivities';
 import { INFO_MESSAGE } from '@/utils/const';
+import { ActivityCategory } from '@/utils/utils';
 
 const YearsStat = ({
   year,
   onClick,
+  category = 'all',
 }: {
   year: string;
   onClick: (_year: string) => void;
+  category?: ActivityCategory;
 }) => {
   const { years } = useActivities();
 
@@ -37,7 +40,12 @@ const YearsStat = ({
       </section>
       <hr />
       {yearsArrayUpdate.map((yearItem) => (
-        <YearStat key={yearItem} year={yearItem} onClick={onClick} />
+        <YearStat
+          key={yearItem}
+          year={yearItem}
+          onClick={onClick}
+          category={category}
+        />
       ))}
     </div>
   );

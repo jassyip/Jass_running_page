@@ -1,7 +1,11 @@
 import { lazy, Suspense } from 'react';
 import Stat from '@/components/Stat';
 import useActivities from '@/hooks/useActivities';
-import { formatPace } from '@/utils/utils';
+import {
+  ActivityCategory,
+  filterCategoryRuns,
+  formatPace,
+} from '@/utils/utils';
 import useHover from '@/hooks/useHover';
 import { yearStats, githubYearStats } from '@assets/index';
 import { loadSvgComponent } from '@/utils/svgUtils';
@@ -11,9 +15,11 @@ import { DIST_UNIT, M_TO_DIST, M_TO_ELEV } from '@/utils/utils';
 const YearStat = ({
   year,
   onClick,
+  category = 'all',
 }: {
   year: string;
   onClick: (_year: string) => void;
+  category?: ActivityCategory;
 }) => {
   let { activities: runs, years } = useActivities();
   // for hover
@@ -27,6 +33,16 @@ const YearStat = ({
   if (years.includes(year)) {
     runs = runs.filter((run) => run.start_date_local.slice(0, 4) === year);
   }
+  // The other layer stays visible as a one-line summary below the main stats.
+  const otherCategory: ActivityCategory | null =
+    category === 'run' ? 'walk' : category === 'walk' ? 'run' : null;
+  const otherRuns = otherCategory
+    ? runs.filter((run) => filterCategoryRuns(run, otherCategory))
+    : [];
+  const otherDistance = (
+    otherRuns.reduce((sum, run) => sum + (run.distance || 0), 0) / M_TO_DIST
+  ).toFixed(1);
+  runs = runs.filter((run) => filterCategoryRuns(run, category));
   let sumDistance = 0;
   let streak = 0;
   let sumElevationGain = 0;
@@ -58,15 +74,22 @@ const YearStat = ({
   sumDistance = parseFloat((sumDistance / M_TO_DIST).toFixed(1));
   const sumElevationGainStr = (sumElevationGain * M_TO_ELEV).toFixed(0);
   const avgPace = formatPace(totalMetersAvail / totalSecondsAvail);
-  const hasHeartRate = !(heartRate === 0);
-  const avgHeartRate = (heartRate / (runs.length - heartRateNullCount)).toFixed(
-    0
-  );
+  const heartRateCount = runs.length - heartRateNullCount;
+  const hasHeartRate = heartRate !== 0 && heartRateCount > 0;
+  const avgHeartRate = hasHeartRate
+    ? (heartRate / heartRateCount).toFixed(0)
+    : '0';
+  const countDescription =
+    category === 'run'
+      ? ' Runs'
+      : category === 'walk'
+        ? ' Walks'
+        : ' Activities';
   return (
     <div className="cursor-pointer" onClick={() => onClick(year)}>
       <section {...eventHandlers}>
         <Stat value={year} description=" Journey" />
-        <Stat value={runs.length} description=" Runs" />
+        <Stat value={runs.length} description={countDescription} />
         <Stat value={sumDistance} description={` ${DIST_UNIT}`} />
         {SHOW_ELEVATION_GAIN && (
           <Stat value={sumElevationGainStr} description=" Elevation Gain" />
@@ -75,6 +98,12 @@ const YearStat = ({
         <Stat value={`${streak} day`} description=" Streak" />
         {hasHeartRate && (
           <Stat value={avgHeartRate} description=" Avg Heart Rate" />
+        )}
+        {otherCategory && otherRuns.length > 0 && (
+          <p className="pb-2 text-sm opacity-70">
+            {otherCategory === 'walk' ? '另有步行' : '另有跑步'}{' '}
+            {otherRuns.length} 次 · {otherDistance} {DIST_UNIT}
+          </p>
         )}
       </section>
       {year !== 'Total' && hovered && (

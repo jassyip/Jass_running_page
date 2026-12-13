@@ -55,6 +55,27 @@ export interface Activity {
   streak: number;
 }
 
+// Activities are layered by their recorded type so walks do not dilute
+// running statistics (and vice versa). Anything else (hiking, cycling, ...)
+// only shows up under "all".
+export type ActivityCategory = 'all' | 'run' | 'walk';
+
+const categoryForActivity = (
+  run: Activity
+): Exclude<ActivityCategory, 'all'> | 'other' => {
+  const type = (run.type || '').toLowerCase();
+  if (type.includes('run')) {
+    return 'run';
+  }
+  if (type.includes('walk')) {
+    return 'walk';
+  }
+  return 'other';
+};
+
+const filterCategoryRuns = (run: Activity, category: ActivityCategory) =>
+  category === 'all' || categoryForActivity(run) === category;
+
 const titleForShow = (run: Activity): string => {
   const date = run.start_date_local.slice(0, 11);
   const distance = (run.distance / M_TO_DIST).toFixed(2);
@@ -344,6 +365,21 @@ const titleForRun = (run: Activity): string => {
   // 3. use time+length if location or type is not available
   const runDistance = run.distance / 1000;
   const runHour = +run.start_date_local.slice(11, 13);
+  if (categoryForActivity(run) === 'walk') {
+    // Keep walks labelled as walks instead of runs in the table.
+    const walkTitles = [
+      [10, '清晨步行'],
+      [14, '午间步行'],
+      [18, '午后步行'],
+      [21, '傍晚步行'],
+    ] as const;
+    for (const [endHour, title] of walkTitles) {
+      if (runHour <= endHour) {
+        return title;
+      }
+    }
+    return '夜晚步行';
+  }
   if (runDistance > 20 && runDistance < 40) {
     return RUN_TITLES.HALF_MARATHON_RUN_TITLE;
   }
@@ -506,6 +542,8 @@ export {
   filterYearRuns,
   filterCityRuns,
   filterTitleRuns,
+  categoryForActivity,
+  filterCategoryRuns,
   filterAndSortRuns,
   sortDateFunc,
   sortDateFuncReverse,
