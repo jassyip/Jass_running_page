@@ -13,8 +13,11 @@ import { useInterval } from '@/hooks/useInterval';
 import { IS_CHINESE } from '@/utils/const';
 import {
   Activity,
+  ActivityCategory,
   IViewState,
+  categoryForActivity,
   filterAndSortRuns,
+  filterCategoryRuns,
   filterCityRuns,
   filterTitleRuns,
   filterYearRuns,
@@ -32,6 +35,8 @@ const Index = () => {
   const { activities, thisYear } = useActivities();
   const themeChangeCounter = useThemeChangeCounter();
   const [year, setYear] = useState(thisYear);
+  // Default to runs only so walks do not dilute the headline stats.
+  const [category, setCategory] = useState<ActivityCategory>('run');
   const [runIndex, setRunIndex] = useState(-1);
   const [title, setTitle] = useState('');
   // Animation states for replacing intervalIdRef
@@ -84,7 +89,7 @@ const Index = () => {
   }, []);
 
   // Memoize expensive calculations
-  const runs = useMemo(() => {
+  const baseRuns = useMemo(() => {
     return filterAndSortRuns(
       activities,
       currentFilter.item,
@@ -92,6 +97,20 @@ const Index = () => {
       sortDateFunc
     );
   }, [activities, currentFilter.item, currentFilter.func]);
+
+  const categoryCounts = useMemo(
+    () => ({
+      all: baseRuns.length,
+      run: baseRuns.filter((run) => filterCategoryRuns(run, 'run')).length,
+      walk: baseRuns.filter((run) => filterCategoryRuns(run, 'walk')).length,
+    }),
+    [baseRuns]
+  );
+
+  const runs = useMemo(
+    () => baseRuns.filter((run) => filterCategoryRuns(run, category)),
+    [baseRuns, category]
+  );
 
   const geoData = useMemo(() => {
     return geoJsonForRuns(runs);
@@ -290,6 +309,9 @@ const Index = () => {
           setYear(runYear);
           setCurrentFilter({ item: runYear, func: filterYearRuns });
         }
+        // Make sure the shared run is visible under the category filter.
+        const targetCategory = categoryForActivity(targetRun);
+        setCategory(targetCategory === 'other' ? 'all' : targetCategory);
       } else {
         // If run doesn't exist, clear the hash and show a warning
         console.warn(`Run with ID ${singleRunId} not found in activities`);
@@ -397,14 +419,41 @@ const Index = () => {
         <h1 className="my-12 mt-6 text-5xl font-extrabold italic">
           <a href={siteUrl}>{siteTitle}</a>
         </h1>
+        <div className="mb-8 flex gap-2" role="group" aria-label="活动类型筛选">
+          {(
+            [
+              ['run', '跑步'],
+              ['walk', '步行'],
+              ['all', '全部'],
+            ] as [ActivityCategory, string][]
+          ).map(([value, label]) => (
+            <button
+              key={value}
+              type="button"
+              aria-pressed={category === value}
+              onClick={() => {
+                setCategory(value);
+                setRunIndex(-1);
+              }}
+              className={`rounded-full border px-4 py-1 text-sm font-semibold italic transition-opacity ${
+                category === value
+                  ? 'opacity-100'
+                  : 'opacity-40 hover:opacity-70'
+              }`}
+            >
+              {label} {categoryCounts[value]}
+            </button>
+          ))}
+        </div>
         {(viewState.zoom ?? 0) <= 3 && IS_CHINESE ? (
           <LocationStat
             changeYear={changeYear}
             changeCity={changeCity}
             changeTitle={changeTitle}
+            category={category}
           />
         ) : (
-          <YearsStat year={year} onClick={changeYear} />
+          <YearsStat year={year} onClick={changeYear} category={category} />
         )}
       </div>
       <div className="w-full lg:w-2/3" id="map-container">
