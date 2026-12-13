@@ -6,6 +6,7 @@ import LocationStat from '@/components/LocationStat';
 import RunMap from '@/components/RunMap';
 import RunTable from '@/components/RunTable';
 import SVGStat from '@/components/SVGStat';
+import TrendChart from '@/components/TrendChart';
 import YearsStat from '@/components/YearsStat';
 import useActivities from '@/hooks/useActivities';
 import useSiteMetadata from '@/hooks/useSiteMetadata';
@@ -466,6 +467,7 @@ const Index = () => {
           thisYear={year}
           animationTrigger={animationTrigger}
         />
+        <TrendChart year={year} category={category} />
         {year === 'Total' ? (
           <SVGStat />
         ) : (
