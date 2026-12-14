@@ -95,6 +95,12 @@ class Generator:
         synced_files = []
 
         for t in tracks:
+            # Some Keep indoor exports carry a bogus first timestamp
+            # (e.g. year 7601) that overflows SQLite dates; skip those
+            # tracks instead of failing the whole sync.
+            if t.start_time is None or not 1970 <= t.start_time.year <= 2100:
+                print(f"skip track with implausible start time: {t.file_names}")
+                continue
             created = update_or_create_activity(
                 self.session, t.to_namedtuple(run_from=file_suffix)
             )
