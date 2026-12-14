@@ -1,0 +1,3014 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" version="1.1" creator="gpx.py -- https://github.com/tkrajina/gpxpy">
+  <trk>
+    <name>gpx from keep</name>
+    <type>Walk</type>
+    <trkseg>
+      <trkpt lat="22.998344746229503" lon="113.88503643110107">
+        <ele>10.431097865104675</ele>
+        <time>7665-03-03T23:41:51Z</time>
+      </trkpt>
+      <trkpt lat="22.99834325220412" lon="113.88503896517408">
+        <ele>10.422662619501352</ele>
+        <time>1970-01-01T00:00:01Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>95</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.998339628000643" lon="113.88504375116327">
+        <ele>10.413609226234257</ele>
+        <time>1970-01-01T00:00:02Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>95</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99833296148839" lon="113.88505033193354">
+        <ele>10.404722942970693</ele>
+        <time>1970-01-01T00:00:03Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>95</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.998324424297095" lon="113.88505638266761">
+        <ele>10.396480693481863</ele>
+        <time>1970-01-01T00:00:04Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>95</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99831031379717" lon="113.88506309341338">
+        <ele>10.388193974271417</ele>
+        <time>1970-01-01T00:00:05Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>95</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.998300810608235" lon="113.88506607607856">
+        <ele>10.386983638629317</ele>
+        <time>1970-01-01T00:00:06Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>95</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99829282680459" lon="113.88506798205447">
+        <ele>10.389535814523697</ele>
+        <time>1970-01-01T00:00:07Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>95</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99828804454953" lon="113.8850690658438">
+        <ele>10.395813445560634</ele>
+        <time>1970-01-01T00:00:08Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.998282807339734" lon="113.88507033317332">
+        <ele>10.404350953176618</ele>
+        <time>1970-01-01T00:00:09Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.998275141450954" lon="113.8850715267044">
+        <ele>10.413466750644147</ele>
+        <time>1970-01-01T00:00:10Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99826658715401" lon="113.88507176453841">
+        <ele>10.422609915956855</ele>
+        <time>1970-01-01T00:00:11Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.998257286225886" lon="113.88507135620014">
+        <ele>10.431928569450974</ele>
+        <time>1970-01-01T00:00:12Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>92</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.998249272989707" lon="113.88507174783813">
+        <ele>10.441425075754523</ele>
+        <time>1970-01-01T00:00:13Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>92</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99824051624691" lon="113.88507279913512">
+        <ele>10.45101434737444</ele>
+        <time>1970-01-01T00:00:14Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>92</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.998228702555604" lon="113.8850741245748">
+        <ele>10.460634803399444</ele>
+        <time>1970-01-01T00:00:15Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>92</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.998215228914397" lon="113.88507626966614">
+        <ele>10.47020429931581</ele>
+        <time>1970-01-01T00:00:16Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>92</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.998201289174453" lon="113.88507952619459">
+        <ele>10.479643834754825</ele>
+        <time>1970-01-01T00:00:17Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>89</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99818824409917" lon="113.88508418873597">
+        <ele>10.487635458819568</ele>
+        <time>1970-01-01T00:00:18Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>89</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99817640007953" lon="113.88508981308603">
+        <ele>10.494543486274779</ele>
+        <time>1970-01-01T00:00:19Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>89</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.998165631712304" lon="113.88509519948525">
+        <ele>10.500355954281986</ele>
+        <time>1970-01-01T00:00:20Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>89</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99815564009207" lon="113.88510012307471">
+        <ele>10.504869163967669</ele>
+        <time>1970-01-01T00:00:21Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>89</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.998145934138368" lon="113.88510445000851">
+        <ele>10.508042469620705</ele>
+        <time>1970-01-01T00:00:22Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>89</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99813675123738" lon="113.885108778996">
+        <ele>10.520386058837175</ele>
+        <time>1970-01-01T00:00:23Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>92</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99812758462794" lon="113.8851127274114">
+        <ele>10.548235305584967</ele>
+        <time>1970-01-01T00:00:24Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>92</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99811772846891" lon="113.88511596152462">
+        <ele>10.59215188305825</ele>
+        <time>1970-01-01T00:00:25Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>92</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.998107535471142" lon="113.88511910916343">
+        <ele>10.653005368076265</ele>
+        <time>1970-01-01T00:00:26Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>92</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.998097582766796" lon="113.88512222763605">
+        <ele>10.734465338289738</ele>
+        <time>1970-01-01T00:00:27Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.998088382505266" lon="113.88512486435124">
+        <ele>10.840021252632141</ele>
+        <time>1970-01-01T00:00:28Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.998079698988942" lon="113.88512641633278">
+        <ele>10.97131413873285</ele>
+        <time>1970-01-01T00:00:29Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99806942806723" lon="113.88512712270742">
+        <ele>11.128437484614551</ele>
+        <time>1970-01-01T00:00:30Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.998057460961792" lon="113.8851281308636">
+        <ele>11.309873048216105</ele>
+        <time>1970-01-01T00:00:31Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.998045366437672" lon="113.88513010558847">
+        <ele>11.513731573708355</ele>
+        <time>1970-01-01T00:00:32Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99803476297084" lon="113.88513323951109">
+        <ele>11.723007775843143</ele>
+        <time>1970-01-01T00:00:33Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.998026201425" lon="113.88513729924303">
+        <ele>11.928385816514492</ele>
+        <time>1970-01-01T00:00:34Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.998018383286972" lon="113.88514202686021">
+        <ele>12.119133586995304</ele>
+        <time>1970-01-01T00:00:35Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99801043088852" lon="113.88514813123045">
+        <ele>12.291167239658535</ele>
+        <time>1970-01-01T00:00:36Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99800242743278" lon="113.88515584489414">
+        <ele>12.44836166780442</ele>
+        <time>1970-01-01T00:00:37Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.997994184288757" lon="113.88516399894684">
+        <ele>12.583561804145575</ele>
+        <time>1970-01-01T00:00:38Z</time>
+      </trkpt>
+      <trkpt lat="22.997984936605352" lon="113.88517161356835">
+        <ele>12.698399685323238</ele>
+        <time>1970-01-01T00:00:39Z</time>
+      </trkpt>
+      <trkpt lat="22.997975214860755" lon="113.88517851641319">
+        <ele>12.81007540691644</ele>
+        <time>1970-01-01T00:00:40Z</time>
+      </trkpt>
+      <trkpt lat="22.99796638966104" lon="113.88518508055925">
+        <ele>12.907600782811642</ele>
+        <time>1970-01-01T00:00:41Z</time>
+      </trkpt>
+      <trkpt lat="22.997958961858295" lon="113.88519181012512">
+        <ele>12.995622855611145</ele>
+        <time>1970-01-01T00:00:42Z</time>
+      </trkpt>
+      <trkpt lat="22.997952340066067" lon="113.88519836667032">
+        <ele>13.066717194393277</ele>
+        <time>1970-01-01T00:00:43Z</time>
+      </trkpt>
+      <trkpt lat="22.9979465473012" lon="113.8852043142743">
+        <ele>13.127899842336774</ele>
+        <time>1970-01-01T00:00:44Z</time>
+      </trkpt>
+      <trkpt lat="22.997941586127105" lon="113.88521032453366">
+        <ele>13.165453529916704</ele>
+        <time>1970-01-01T00:00:45Z</time>
+      </trkpt>
+      <trkpt lat="22.997936435923112" lon="113.88521772230668">
+        <ele>13.18615356925875</ele>
+        <time>1970-01-01T00:00:46Z</time>
+      </trkpt>
+      <trkpt lat="22.99793016550551" lon="113.88522687386445">
+        <ele>13.20090420730412</ele>
+        <time>1970-01-01T00:00:47Z</time>
+      </trkpt>
+      <trkpt lat="22.997922656803937" lon="113.88523707803029">
+        <ele>13.205397356301546</ele>
+        <time>1970-01-01T00:00:48Z</time>
+      </trkpt>
+      <trkpt lat="22.997914436476616" lon="113.88524723348836">
+        <ele>13.196672890335321</ele>
+        <time>1970-01-01T00:00:49Z</time>
+      </trkpt>
+      <trkpt lat="22.997905867250022" lon="113.88525667632359">
+        <ele>13.178663060069084</ele>
+        <time>1970-01-01T00:00:50Z</time>
+      </trkpt>
+      <trkpt lat="22.997897238543704" lon="113.88526555753383">
+        <ele>13.15318316128105</ele>
+        <time>1970-01-01T00:00:51Z</time>
+      </trkpt>
+      <trkpt lat="22.997888728818253" lon="113.88527479196341">
+        <ele>13.116491845808923</ele>
+        <time>1970-01-01T00:00:52Z</time>
+      </trkpt>
+      <trkpt lat="22.997880334548242" lon="113.88528511395742">
+        <ele>13.075563099235296</ele>
+        <time>1970-01-01T00:00:53Z</time>
+      </trkpt>
+      <trkpt lat="22.997872253554213" lon="113.88529566398465">
+        <ele>13.021766345016658</ele>
+        <time>1970-01-01T00:00:54Z</time>
+      </trkpt>
+      <trkpt lat="22.99786483525937" lon="113.88530506103189">
+        <ele>12.971910576336086</ele>
+        <time>1970-01-01T00:00:55Z</time>
+      </trkpt>
+      <trkpt lat="22.997858120080995" lon="113.88531328199106">
+        <ele>12.924516849219799</ele>
+        <time>1970-01-01T00:00:56Z</time>
+      </trkpt>
+      <trkpt lat="22.99785128893162" lon="113.88532120964496">
+        <ele>12.882847445085645</ele>
+        <time>1970-01-01T00:00:57Z</time>
+      </trkpt>
+      <trkpt lat="22.997843395620585" lon="113.88532929665844">
+        <ele>12.845325742848217</ele>
+        <time>1970-01-01T00:00:58Z</time>
+      </trkpt>
+      <trkpt lat="22.997834056179688" lon="113.885337196793">
+        <ele>12.805562200956047</ele>
+        <time>1970-01-01T00:00:59Z</time>
+      </trkpt>
+      <trkpt lat="22.99782315155806" lon="113.88534458065018">
+        <ele>12.76623226236552</ele>
+        <time>1970-01-01T00:01:00Z</time>
+      </trkpt>
+      <trkpt lat="22.997810952726073" lon="113.8853512665187">
+        <ele>12.727413168177009</ele>
+        <time>1970-01-01T00:01:01Z</time>
+      </trkpt>
+      <trkpt lat="22.99779858495924" lon="113.88535744613557">
+        <ele>12.688674583099782</ele>
+        <time>1970-01-01T00:01:02Z</time>
+      </trkpt>
+      <trkpt lat="22.99778681342084" lon="113.88536407623089">
+        <ele>12.648982053622603</ele>
+        <time>1970-01-01T00:01:03Z</time>
+      </trkpt>
+      <trkpt lat="22.997776074901413" lon="113.88537195773296">
+        <ele>12.608695303089917</ele>
+        <time>1970-01-01T00:01:04Z</time>
+      </trkpt>
+      <trkpt lat="22.997766533933166" lon="113.88538095504609">
+        <ele>12.56896769721061</ele>
+        <time>1970-01-01T00:01:05Z</time>
+      </trkpt>
+      <trkpt lat="22.997758215986725" lon="113.88539028279071">
+        <ele>12.532977377995849</ele>
+        <time>1970-01-01T00:01:06Z</time>
+      </trkpt>
+      <trkpt lat="22.997750330016988" lon="113.88539953474685">
+        <ele>12.50140181183815</ele>
+        <time>1970-01-01T00:01:07Z</time>
+      </trkpt>
+      <trkpt lat="22.9977423210189" lon="113.88540835368161">
+        <ele>12.476460947655141</ele>
+        <time>1970-01-01T00:01:08Z</time>
+      </trkpt>
+      <trkpt lat="22.99773421048296" lon="113.8854163599632">
+        <ele>12.459113526158035</ele>
+        <time>1970-01-01T00:01:09Z</time>
+      </trkpt>
+      <trkpt lat="22.99772556409029" lon="113.88542419249853">
+        <ele>12.45081637147814</ele>
+        <time>1970-01-01T00:01:10Z</time>
+      </trkpt>
+      <trkpt lat="22.99771650190141" lon="113.88543224929039">
+        <ele>12.455709133297205</ele>
+        <time>1970-01-01T00:01:11Z</time>
+      </trkpt>
+      <trkpt lat="22.99770686941249" lon="113.88544064294214">
+        <ele>12.47198685258627</ele>
+        <time>1970-01-01T00:01:12Z</time>
+      </trkpt>
+      <trkpt lat="22.997696677587307" lon="113.8854494328537">
+        <ele>12.499598886817694</ele>
+        <time>1970-01-01T00:01:13Z</time>
+      </trkpt>
+      <trkpt lat="22.99768656974808" lon="113.88545824816798">
+        <ele>12.534098315052688</ele>
+        <time>1970-01-01T00:01:14Z</time>
+      </trkpt>
+      <trkpt lat="22.9976768110921" lon="113.88546722880709">
+        <ele>12.570729249157012</ele>
+        <time>1970-01-01T00:01:15Z</time>
+      </trkpt>
+      <trkpt lat="22.99766744586248" lon="113.88547693976764">
+        <ele>12.608550123870373</ele>
+        <time>1970-01-01T00:01:16Z</time>
+      </trkpt>
+      <trkpt lat="22.997658617355018" lon="113.88548673025323">
+        <ele>12.653402592986822</ele>
+        <time>1970-01-01T00:01:17Z</time>
+      </trkpt>
+      <trkpt lat="22.997650655905833" lon="113.88549582533794">
+        <ele>12.700683867558837</ele>
+        <time>1970-01-01T00:01:18Z</time>
+      </trkpt>
+      <trkpt lat="22.997643939109807" lon="113.88550448468855">
+        <ele>12.750540365464985</ele>
+        <time>1970-01-01T00:01:19Z</time>
+      </trkpt>
+      <trkpt lat="22.997638384694614" lon="113.88551363915954">
+        <ele>12.803804186172783</ele>
+        <time>1970-01-01T00:01:20Z</time>
+      </trkpt>
+      <trkpt lat="22.997633073846536" lon="113.88552391715524">
+        <ele>12.85383958555758</ele>
+        <time>1970-01-01T00:01:21Z</time>
+      </trkpt>
+      <trkpt lat="22.997627060575397" lon="113.88553443554054">
+        <ele>12.904365469701588</ele>
+        <time>1970-01-01T00:01:22Z</time>
+      </trkpt>
+      <trkpt lat="22.997619680961098" lon="113.88554385125074">
+        <ele>12.948955400846899</ele>
+        <time>1970-01-01T00:01:23Z</time>
+      </trkpt>
+      <trkpt lat="22.99761113884498" lon="113.88555128201273">
+        <ele>12.990846117958426</ele>
+        <time>1970-01-01T00:01:24Z</time>
+      </trkpt>
+      <trkpt lat="22.997602096119515" lon="113.88555706626704">
+        <ele>13.025223254226148</ele>
+        <time>1970-01-01T00:01:25Z</time>
+      </trkpt>
+      <trkpt lat="22.99759235918121" lon="113.88556258513289">
+        <ele>13.051415388472378</ele>
+        <time>1970-01-01T00:01:26Z</time>
+      </trkpt>
+      <trkpt lat="22.997581523183804" lon="113.88556880534611">
+        <ele>13.071621707640588</ele>
+        <time>1970-01-01T00:01:27Z</time>
+      </trkpt>
+      <trkpt lat="22.997570691532427" lon="113.88557566508338">
+        <ele>13.081989365629852</ele>
+        <time>1970-01-01T00:01:28Z</time>
+      </trkpt>
+      <trkpt lat="22.997560474176552" lon="113.88558267967166">
+        <ele>13.07065540086478</ele>
+        <time>1970-01-01T00:01:29Z</time>
+      </trkpt>
+      <trkpt lat="22.997550526265826" lon="113.88558996076107">
+        <ele>13.05261430516839</ele>
+        <time>1970-01-01T00:01:30Z</time>
+      </trkpt>
+      <trkpt lat="22.997541249091277" lon="113.8855976629306">
+        <ele>13.037854608148336</ele>
+        <time>1970-01-01T00:01:31Z</time>
+      </trkpt>
+      <trkpt lat="22.997532150041884" lon="113.88560533226378">
+        <ele>13.015915611758828</ele>
+        <time>1970-01-01T00:01:32Z</time>
+      </trkpt>
+      <trkpt lat="22.99752260265342" lon="113.88561242431845">
+        <ele>12.971064144745469</ele>
+        <time>1970-01-01T00:01:33Z</time>
+      </trkpt>
+      <trkpt lat="22.997512655432864" lon="113.88561837115658">
+        <ele>12.91672429163009</ele>
+        <time>1970-01-01T00:01:34Z</time>
+      </trkpt>
+      <trkpt lat="22.997502407804184" lon="113.88562214757246">
+        <ele>12.859902345575392</ele>
+        <time>1970-01-01T00:01:35Z</time>
+      </trkpt>
+      <trkpt lat="22.997492234407556" lon="113.88562442189784">
+        <ele>12.796916187740862</ele>
+        <time>1970-01-01T00:01:36Z</time>
+      </trkpt>
+      <trkpt lat="22.997483809908697" lon="113.88562708406036">
+        <ele>12.730144647881389</ele>
+        <time>1970-01-01T00:01:37Z</time>
+      </trkpt>
+      <trkpt lat="22.997477950529053" lon="113.88563180085812">
+        <ele>12.656611125916243</ele>
+        <time>1970-01-01T00:01:38Z</time>
+      </trkpt>
+      <trkpt lat="22.997473908180314" lon="113.88563893728583">
+        <ele>12.573708097450435</ele>
+        <time>1970-01-01T00:01:39Z</time>
+      </trkpt>
+      <trkpt lat="22.997470330523075" lon="113.88564884702836">
+        <ele>12.482982529327273</ele>
+        <time>1970-01-01T00:01:40Z</time>
+      </trkpt>
+      <trkpt lat="22.99746568166283" lon="113.88566142230458">
+        <ele>12.378016734495759</ele>
+        <time>1970-01-01T00:01:41Z</time>
+      </trkpt>
+      <trkpt lat="22.997460068035064" lon="113.88567411003828">
+        <ele>12.260691676288843</ele>
+        <time>1970-01-01T00:01:42Z</time>
+      </trkpt>
+      <trkpt lat="22.997454113867736" lon="113.88568556926428">
+        <ele>12.133707261644304</ele>
+        <time>1970-01-01T00:01:43Z</time>
+      </trkpt>
+      <trkpt lat="22.997447919195825" lon="113.88569675521184">
+        <ele>11.996677443385124</ele>
+        <time>1970-01-01T00:01:44Z</time>
+      </trkpt>
+      <trkpt lat="22.99744127357172" lon="113.88570840845458">
+        <ele>11.85403127875179</ele>
+        <time>1970-01-01T00:01:45Z</time>
+      </trkpt>
+      <trkpt lat="22.997434250358868" lon="113.88571973666106">
+        <ele>11.711507691070437</ele>
+        <time>1970-01-01T00:01:46Z</time>
+      </trkpt>
+      <trkpt lat="22.997427547688822" lon="113.88573030350761">
+        <ele>11.571811946108937</ele>
+        <time>1970-01-01T00:01:47Z</time>
+      </trkpt>
+      <trkpt lat="22.997421420095986" lon="113.88574064133427">
+        <ele>11.432305577211082</ele>
+        <time>1970-01-01T00:01:48Z</time>
+      </trkpt>
+      <trkpt lat="22.99741537466136" lon="113.88575074688104">
+        <ele>11.299353497102857</ele>
+        <time>1970-01-01T00:01:49Z</time>
+      </trkpt>
+      <trkpt lat="22.997409298195098" lon="113.88576053928995">
+        <ele>11.171958422288299</ele>
+        <time>1970-01-01T00:01:50Z</time>
+      </trkpt>
+      <trkpt lat="22.99740339827417" lon="113.88577001446575">
+        <ele>11.049983564764261</ele>
+        <time>1970-01-01T00:01:51Z</time>
+      </trkpt>
+      <trkpt lat="22.997397319699783" lon="113.88577918947547">
+        <ele>10.940373779274523</ele>
+        <time>1970-01-01T00:01:52Z</time>
+      </trkpt>
+      <trkpt lat="22.997391086324505" lon="113.88578830322098">
+        <ele>10.836523355916142</ele>
+        <time>1970-01-01T00:01:53Z</time>
+      </trkpt>
+      <trkpt lat="22.997385058136977" lon="113.88579732633967">
+        <ele>10.75582486577332</ele>
+        <time>1970-01-01T00:01:54Z</time>
+      </trkpt>
+      <trkpt lat="22.99737961750239" lon="113.88580611548103">
+        <ele>10.690265262499452</ele>
+        <time>1970-01-01T00:01:55Z</time>
+      </trkpt>
+      <trkpt lat="22.99737486385259" lon="113.88581497339909">
+        <ele>10.645639223977923</ele>
+        <time>1970-01-01T00:01:56Z</time>
+      </trkpt>
+      <trkpt lat="22.99737037593232" lon="113.88582422751146">
+        <ele>10.612035603262484</ele>
+        <time>1970-01-01T00:01:57Z</time>
+      </trkpt>
+      <trkpt lat="22.99736527366843" lon="113.88583412353886">
+        <ele>10.599982533603907</ele>
+        <time>1970-01-01T00:01:58Z</time>
+      </trkpt>
+      <trkpt lat="22.997358651846497" lon="113.88584447336795">
+        <ele>10.591311004012823</ele>
+        <time>1970-01-01T00:01:59Z</time>
+      </trkpt>
+      <trkpt lat="22.997350174699854" lon="113.88585393600691">
+        <ele>10.584168322384357</ele>
+        <time>1970-01-01T00:02:00Z</time>
+      </trkpt>
+      <trkpt lat="22.99734004540417" lon="113.88586172868334">
+        <ele>10.587009113281965</ele>
+        <time>1970-01-01T00:02:01Z</time>
+      </trkpt>
+      <trkpt lat="22.997328609421025" lon="113.88586838333735">
+        <ele>10.587157278321683</ele>
+        <time>1970-01-01T00:02:02Z</time>
+      </trkpt>
+      <trkpt lat="22.99731660982074" lon="113.8858745048572">
+        <ele>10.582130493596196</ele>
+        <time>1970-01-01T00:02:03Z</time>
+      </trkpt>
+      <trkpt lat="22.997305072831068" lon="113.8858804767066">
+        <ele>10.577629274688661</ele>
+        <time>1970-01-01T00:02:04Z</time>
+      </trkpt>
+      <trkpt lat="22.997294934491965" lon="113.88588632130433">
+        <ele>10.57982502039522</ele>
+        <time>1970-01-01T00:02:05Z</time>
+      </trkpt>
+      <trkpt lat="22.997285958792183" lon="113.88589189698706">
+        <ele>10.572310561314225</ele>
+        <time>1970-01-01T00:02:06Z</time>
+      </trkpt>
+      <trkpt lat="22.997277418115807" lon="113.8858981780987">
+        <ele>10.561750831082463</ele>
+        <time>1970-01-01T00:02:07Z</time>
+      </trkpt>
+      <trkpt lat="22.997268895194868" lon="113.8859059727272">
+        <ele>10.543245989829302</ele>
+        <time>1970-01-01T00:02:08Z</time>
+      </trkpt>
+      <trkpt lat="22.997260024964326" lon="113.8859152176438">
+        <ele>10.52563794888556</ele>
+        <time>1970-01-01T00:02:09Z</time>
+      </trkpt>
+      <trkpt lat="22.997250456117587" lon="113.88592553408073">
+        <ele>10.504953881725669</ele>
+        <time>1970-01-01T00:02:10Z</time>
+      </trkpt>
+      <trkpt lat="22.997240560862597" lon="113.88593586003938">
+        <ele>10.490067307837307</ele>
+        <time>1970-01-01T00:02:11Z</time>
+      </trkpt>
+      <trkpt lat="22.997230839854847" lon="113.88594576062061">
+        <ele>10.483426242135465</ele>
+        <time>1970-01-01T00:02:12Z</time>
+      </trkpt>
+      <trkpt lat="22.997221042002842" lon="113.88595552476139">
+        <ele>10.489635957404971</ele>
+        <time>1970-01-01T00:02:13Z</time>
+      </trkpt>
+      <trkpt lat="22.99721136500852" lon="113.88596492987392">
+        <ele>10.50638554804027</ele>
+        <time>1970-01-01T00:02:14Z</time>
+      </trkpt>
+      <trkpt lat="22.997202653247513" lon="113.8859739320013">
+        <ele>10.530599494464695</ele>
+        <time>1970-01-01T00:02:15Z</time>
+      </trkpt>
+      <trkpt lat="22.997195735624356" lon="113.88598238988543">
+        <ele>10.56362552754581</ele>
+        <time>1970-01-01T00:02:16Z</time>
+      </trkpt>
+      <trkpt lat="22.997190217381316" lon="113.885991024117">
+        <ele>10.601173787377775</ele>
+        <time>1970-01-01T00:02:17Z</time>
+      </trkpt>
+      <trkpt lat="22.997184753845623" lon="113.88600068683922">
+        <ele>10.647544719278812</ele>
+        <time>1970-01-01T00:02:18Z</time>
+      </trkpt>
+      <trkpt lat="22.997178635315436" lon="113.88601079056838">
+        <ele>10.705812201835215</ele>
+        <time>1970-01-01T00:02:19Z</time>
+      </trkpt>
+      <trkpt lat="22.997171781506044" lon="113.88602080964398">
+        <ele>10.758321484550834</ele>
+        <time>1970-01-01T00:02:20Z</time>
+      </trkpt>
+      <trkpt lat="22.997164495633008" lon="113.88603075824767">
+        <ele>10.796941177919507</ele>
+        <time>1970-01-01T00:02:21Z</time>
+      </trkpt>
+      <trkpt lat="22.99715713015658" lon="113.88604066947092">
+        <ele>10.835236003622413</ele>
+        <time>1970-01-01T00:02:22Z</time>
+      </trkpt>
+      <trkpt lat="22.997150082545062" lon="113.88605049144344">
+        <ele>10.869820760563016</ele>
+        <time>1970-01-01T00:02:23Z</time>
+      </trkpt>
+      <trkpt lat="22.99714339504123" lon="113.88606012241101">
+        <ele>10.899178249761462</ele>
+        <time>1970-01-01T00:02:24Z</time>
+      </trkpt>
+      <trkpt lat="22.997136842615134" lon="113.88606949248327">
+        <ele>10.924519622698426</ele>
+        <time>1970-01-01T00:02:25Z</time>
+      </trkpt>
+      <trkpt lat="22.997130280174943" lon="113.88607831139373">
+        <ele>10.942988248541951</ele>
+        <time>1970-01-01T00:02:26Z</time>
+      </trkpt>
+      <trkpt lat="22.997123244142394" lon="113.88608659803958">
+        <ele>10.959885676391423</ele>
+        <time>1970-01-01T00:02:27Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>106</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.997115021443285" lon="113.88609497414285">
+        <ele>10.966540371067822</ele>
+        <time>1970-01-01T00:02:28Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>106</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.997105424893203" lon="113.88610358948628">
+        <ele>10.965791263617575</ele>
+        <time>1970-01-01T00:02:29Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>106</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99709513337663" lon="113.88611186090354">
+        <ele>10.956671183928847</ele>
+        <time>1970-01-01T00:02:30Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>106</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99708496338601" lon="113.88611897671557">
+        <ele>10.945787782780826</ele>
+        <time>1970-01-01T00:02:31Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>106</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.997074369948347" lon="113.8861257341909">
+        <ele>10.942762454040349</ele>
+        <time>1970-01-01T00:02:32Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>106</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.997063887542122" lon="113.88613319196399">
+        <ele>10.948962269350886</ele>
+        <time>1970-01-01T00:02:33Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>106</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.997055369177076" lon="113.8861413025512">
+        <ele>10.961997783742845</ele>
+        <time>1970-01-01T00:02:34Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>106</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99704944784609" lon="113.88614967249941">
+        <ele>10.976586524397135</ele>
+        <time>1970-01-01T00:02:35Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>106</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99704525997207" lon="113.88615796826056">
+        <ele>10.988174011930823</ele>
+        <time>1970-01-01T00:02:36Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>106</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.997041272619796" lon="113.88616678702817">
+        <ele>10.992095177993178</ele>
+        <time>1970-01-01T00:02:37Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>106</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.997036527809282" lon="113.88617652111165">
+        <ele>10.9925631666556</ele>
+        <time>1970-01-01T00:02:38Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>106</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99703087523922" lon="113.88618653734521">
+        <ele>10.985485885292292</ele>
+        <time>1970-01-01T00:02:39Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>103</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.997023954839623" lon="113.88619647764794">
+        <ele>10.97408977523446</ele>
+        <time>1970-01-01T00:02:40Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>103</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99701571707438" lon="113.88620616460825">
+        <ele>10.95445445086807</ele>
+        <time>1970-01-01T00:02:41Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>103</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.997007079414644" lon="113.88621571376038">
+        <ele>10.929758597165346</ele>
+        <time>1970-01-01T00:02:42Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>103</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99699941669856" lon="113.88622567202523">
+        <ele>10.896995086222887</ele>
+        <time>1970-01-01T00:02:43Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>103</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99699327945992" lon="113.88623564209351">
+        <ele>10.857666544616222</ele>
+        <time>1970-01-01T00:02:44Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>100</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996987925170433" lon="113.88624537966886">
+        <ele>10.811336969025433</ele>
+        <time>1970-01-01T00:02:45Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>100</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99698278676821" lon="113.88625507111965">
+        <ele>10.757491037249565</ele>
+        <time>1970-01-01T00:02:46Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>100</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996978067437162" lon="113.88626449086365">
+        <ele>10.69810604583472</ele>
+        <time>1970-01-01T00:02:47Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>100</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99697391054023" lon="113.88627389397655">
+        <ele>10.634425693191588</ele>
+        <time>1970-01-01T00:02:48Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>100</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996969307938162" lon="113.88628391021444">
+        <ele>10.567585848271847</ele>
+        <time>1970-01-01T00:02:49Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>100</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996963077822162" lon="113.88629439943666">
+        <ele>10.499141933396459</ele>
+        <time>1970-01-01T00:02:50Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>100</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.9969553652431" lon="113.88630458684013">
+        <ele>10.430933805182576</ele>
+        <time>1970-01-01T00:02:51Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>100</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996947125268274" lon="113.8863137651662">
+        <ele>10.368247076869011</ele>
+        <time>1970-01-01T00:02:52Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>100</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996939312279544" lon="113.8863221631971">
+        <ele>10.311078244820237</ele>
+        <time>1970-01-01T00:02:53Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>98</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99693214220784" lon="113.88633082384688">
+        <ele>10.262976966798306</ele>
+        <time>1970-01-01T00:02:54Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>98</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99692526113464" lon="113.88634024427287">
+        <ele>10.225681715644896</ele>
+        <time>1970-01-01T00:02:55Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>98</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996918375643183" lon="113.88634975648621">
+        <ele>10.2006877027452</ele>
+        <time>1970-01-01T00:02:56Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>98</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996911600806914" lon="113.88635827741338">
+        <ele>10.188080625608563</ele>
+        <time>1970-01-01T00:02:57Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>98</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996905552792033" lon="113.88636582319816">
+        <ele>10.185270128771663</ele>
+        <time>1970-01-01T00:02:58Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>98</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99690089462535" lon="113.88637308738483">
+        <ele>10.194000634364784</ele>
+        <time>1970-01-01T00:02:59Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>98</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996897462640653" lon="113.88638035002427">
+        <ele>10.215917768888175</ele>
+        <time>1970-01-01T00:03:00Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99689442698899" lon="113.88638754177211">
+        <ele>10.254694666713476</ele>
+        <time>1970-01-01T00:03:01Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99689058898397" lon="113.88639547251297">
+        <ele>10.319014236330986</ele>
+        <time>1970-01-01T00:03:02Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99688492582205" lon="113.88640455358968">
+        <ele>10.406402890570462</ele>
+        <time>1970-01-01T00:03:03Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996877376962754" lon="113.88641345391814">
+        <ele>10.522088905796409</ele>
+        <time>1970-01-01T00:03:04Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996867947765246" lon="113.88642060314278">
+        <ele>10.665980758145452</ele>
+        <time>1970-01-01T00:03:05Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996856949019563" lon="113.88642565995427">
+        <ele>10.83346290141344</ele>
+        <time>1970-01-01T00:03:06Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996845273784725" lon="113.88642935187241">
+        <ele>11.020998631604016</ele>
+        <time>1970-01-01T00:03:07Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996834404808688" lon="113.8864320664656">
+        <ele>11.215657212771475</ele>
+        <time>1970-01-01T00:03:08Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996824856147356" lon="113.88643374379018">
+        <ele>11.413158701732755</ele>
+        <time>1970-01-01T00:03:09Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996816375795433" lon="113.88643459281782">
+        <ele>11.610280969180167</ele>
+        <time>1970-01-01T00:03:10Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996808694260285" lon="113.88643506658988">
+        <ele>11.797620477154851</ele>
+        <time>1970-01-01T00:03:11Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996799863954262" lon="113.88643489978544">
+        <ele>11.959381236694753</ele>
+        <time>1970-01-01T00:03:12Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996788714670487" lon="113.88643348966161">
+        <ele>12.087427052669227</ele>
+        <time>1970-01-01T00:03:13Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996776547482686" lon="113.88643111761917">
+        <ele>12.171263749711215</ele>
+        <time>1970-01-01T00:03:14Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>84</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99676455367542" lon="113.88642810509862">
+        <ele>12.215864139609039</ele>
+        <time>1970-01-01T00:03:15Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>84</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996753169962396" lon="113.88642447747354">
+        <ele>12.2240130584687</ele>
+        <time>1970-01-01T00:03:16Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>84</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996741925203597" lon="113.88642123242589">
+        <ele>12.188132016919553</ele>
+        <time>1970-01-01T00:03:17Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>84</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996730257064353" lon="113.88641900212164">
+        <ele>12.134367791004479</ele>
+        <time>1970-01-01T00:03:18Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>84</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996717813400753" lon="113.88641750665306">
+        <ele>12.062431647442281</ele>
+        <time>1970-01-01T00:03:19Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>84</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99670448199692" lon="113.8864163919645">
+        <ele>11.985248220153153</ele>
+        <time>1970-01-01T00:03:20Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996690934547683" lon="113.88641555247148">
+        <ele>11.884447463788092</ele>
+        <time>1970-01-01T00:03:21Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99667755510955" lon="113.88641409735867">
+        <ele>11.775540991686285</ele>
+        <time>1970-01-01T00:03:22Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996664836855636" lon="113.88641106048823">
+        <ele>11.658743789419532</ele>
+        <time>1970-01-01T00:03:23Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.9966527822794" lon="113.88640652762119">
+        <ele>11.540834120474756</ele>
+        <time>1970-01-01T00:03:24Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996640577460916" lon="113.88640098133682">
+        <ele>11.426569033414125</ele>
+        <time>1970-01-01T00:03:25Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996628201105672" lon="113.88639470284905">
+        <ele>11.324236763641238</ele>
+        <time>1970-01-01T00:03:26Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99661620114918" lon="113.88638830935926">
+        <ele>11.239470650441945</ele>
+        <time>1970-01-01T00:03:27Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996605060721805" lon="113.8863830271898">
+        <ele>11.166977199725807</ele>
+        <time>1970-01-01T00:03:28Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996594807474597" lon="113.8863793823534">
+        <ele>11.103966277092695</ele>
+        <time>1970-01-01T00:03:29Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996585196622362" lon="113.88637694864032">
+        <ele>11.01633461471647</ele>
+        <time>1970-01-01T00:03:30Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996575608593567" lon="113.88637519731736">
+        <ele>10.931257223710418</ele>
+        <time>1970-01-01T00:03:31Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996565442564723" lon="113.8863732012371">
+        <ele>10.84505046531558</ele>
+        <time>1970-01-01T00:03:32Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996554366503236" lon="113.88637026601242">
+        <ele>10.756652743555605</ele>
+        <time>1970-01-01T00:03:33Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>83</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996541387616265" lon="113.88636648238034">
+        <ele>10.687673633918166</ele>
+        <time>1970-01-01T00:03:34Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>83</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99652759351089" lon="113.88636130057002">
+        <ele>10.624946098774672</ele>
+        <time>1970-01-01T00:03:35Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>83</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99651413702372" lon="113.88635531431802">
+        <ele>10.568725339137018</ele>
+        <time>1970-01-01T00:03:36Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>83</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99650131968827" lon="113.88634947207339">
+        <ele>10.51941233035177</ele>
+        <time>1970-01-01T00:03:37Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>83</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996489848511388" lon="113.88634416217411">
+        <ele>10.477691687643528</ele>
+        <time>1970-01-01T00:03:38Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>83</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99647880590482" lon="113.88633924051297">
+        <ele>10.44665668066591</ele>
+        <time>1970-01-01T00:03:39Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>83</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99646725172172" lon="113.88633477840033">
+        <ele>10.432483069598675</ele>
+        <time>1970-01-01T00:03:40Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>83</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996455810852105" lon="113.88633100937612">
+        <ele>10.441671644337475</ele>
+        <time>1970-01-01T00:03:41Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>83</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996444521989478" lon="113.88632806722346">
+        <ele>10.475594662129879</ele>
+        <time>1970-01-01T00:03:42Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>83</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996432801866334" lon="113.88632586565583">
+        <ele>10.52873011957854</ele>
+        <time>1970-01-01T00:03:43Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99641924602844" lon="113.88632403626906">
+        <ele>10.589406792074442</ele>
+        <time>1970-01-01T00:03:44Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99640416574055" lon="113.88632187020396">
+        <ele>10.644588423892856</ele>
+        <time>1970-01-01T00:03:45Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996389442577183" lon="113.88631845953554">
+        <ele>10.68248223979026</ele>
+        <time>1970-01-01T00:03:46Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99637603426901" lon="113.88631401496295">
+        <ele>10.697298998944461</ele>
+        <time>1970-01-01T00:03:47Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996364608802246" lon="113.88630866806243">
+        <ele>10.688638865947723</ele>
+        <time>1970-01-01T00:03:48Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996355322753182" lon="113.88630236889114">
+        <ele>10.657355387695134</ele>
+        <time>1970-01-01T00:03:49Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996347745334454" lon="113.88629538465787">
+        <ele>10.614431856200099</ele>
+        <time>1970-01-01T00:03:50Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996341222345226" lon="113.88628810369136">
+        <ele>10.567289726808667</ele>
+        <time>1970-01-01T00:03:51Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99633514581258" lon="113.88628098740676">
+        <ele>10.523853578604758</ele>
+        <time>1970-01-01T00:03:52Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99632890381256" lon="113.88627448649773">
+        <ele>10.49137545004487</ele>
+        <time>1970-01-01T00:03:53Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99632217220955" lon="113.88626890590072">
+        <ele>10.474426491186023</ele>
+        <time>1970-01-01T00:03:54Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99631492920314" lon="113.88626367086994">
+        <ele>10.47349875047803</ele>
+        <time>1970-01-01T00:03:55Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996307133563676" lon="113.8862578575608">
+        <ele>10.486346997320652</ele>
+        <time>1970-01-01T00:03:56Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996298844996314" lon="113.88625150558435">
+        <ele>10.51008665189147</ele>
+        <time>1970-01-01T00:03:57Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99629017836198" lon="113.88624508205548">
+        <ele>10.541638549417257</ele>
+        <time>1970-01-01T00:03:58Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996281479427" lon="113.88623863890464">
+        <ele>10.576787220314145</ele>
+        <time>1970-01-01T00:03:59Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996273071698056" lon="113.88623232303247">
+        <ele>10.61075962241739</ele>
+        <time>1970-01-01T00:04:00Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996265029249056" lon="113.88622647894972">
+        <ele>10.640417301096022</ele>
+        <time>1970-01-01T00:04:01Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996257375548055" lon="113.8862208254851">
+        <ele>10.664766156114638</ele>
+        <time>1970-01-01T00:04:02Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99624984579785" lon="113.88621494427107">
+        <ele>10.683949290774763</ele>
+        <time>1970-01-01T00:04:03Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99624178917974" lon="113.88620899006021">
+        <ele>10.698486835695803</ele>
+        <time>1970-01-01T00:04:04Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99623280370742" lon="113.88620307375993">
+        <ele>10.709138034842908</ele>
+        <time>1970-01-01T00:04:05Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996223443070903" lon="113.88619754398538">
+        <ele>10.716325304470956</ele>
+        <time>1970-01-01T00:04:06Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996214593850144" lon="113.88619282765534">
+        <ele>10.72024954110384</ele>
+        <time>1970-01-01T00:04:07Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99620686071183" lon="113.88618871059656">
+        <ele>10.720999765209854</ele>
+        <time>1970-01-01T00:04:08Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>82</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996199511886843" lon="113.88618447992074">
+        <ele>10.718771720305085</ele>
+        <time>1970-01-01T00:04:09Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>85</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996191426826407" lon="113.88617956930737">
+        <ele>10.713577759452164</ele>
+        <time>1970-01-01T00:04:10Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>85</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99618266524072" lon="113.8861742607152">
+        <ele>10.70538708101958</ele>
+        <time>1970-01-01T00:04:11Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>85</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996173886354345" lon="113.88617018695636">
+        <ele>10.694191174581647</ele>
+        <time>1970-01-01T00:04:12Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>85</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996164934917783" lon="113.88616837512507">
+        <ele>10.680117058567703</ele>
+        <time>1970-01-01T00:04:13Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>85</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996155092036844" lon="113.8861681911051">
+        <ele>10.66346294619143</ele>
+        <time>1970-01-01T00:04:14Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>84</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996144264050184" lon="113.88616767223267">
+        <ele>10.64475366845727</ele>
+        <time>1970-01-01T00:04:15Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>84</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996133447898362" lon="113.88616516052697">
+        <ele>10.62484313827008</ele>
+        <time>1970-01-01T00:04:16Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>84</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99612366782279" lon="113.88616080706366">
+        <ele>10.604789075441658</ele>
+        <time>1970-01-01T00:04:17Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>84</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996114726280656" lon="113.88615603035747">
+        <ele>10.585595579817891</ele>
+        <time>1970-01-01T00:04:18Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>84</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996106185154268" lon="113.88615178278114">
+        <ele>10.567895621992648</ele>
+        <time>1970-01-01T00:04:19Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>84</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99609703352407" lon="113.88614779981295">
+        <ele>10.552031684666872</ele>
+        <time>1970-01-01T00:04:20Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>84</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99608675925011" lon="113.88614365675532">
+        <ele>10.53808824904263</ele>
+        <time>1970-01-01T00:04:21Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>84</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99607551803174" lon="113.88613899609534">
+        <ele>10.525959560647607</ele>
+        <time>1970-01-01T00:04:22Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>84</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996063729493233" lon="113.88613390476387">
+        <ele>10.51544015109539</ele>
+        <time>1970-01-01T00:04:23Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99605181636827" lon="113.88612881528258">
+        <ele>10.50635815039277</ele>
+        <time>1970-01-01T00:04:24Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996040925045282" lon="113.88612443590826">
+        <ele>10.498465138487518</ele>
+        <time>1970-01-01T00:04:25Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996031961396472" lon="113.8861212866847">
+        <ele>10.491378616541624</ele>
+        <time>1970-01-01T00:04:26Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996023793008593" lon="113.88611811416023">
+        <ele>10.484912507236004</ele>
+        <time>1970-01-01T00:04:27Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99601511334849" lon="113.88611395286951">
+        <ele>10.478874993510544</ele>
+        <time>1970-01-01T00:04:28Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996005723486036" lon="113.88610925130912">
+        <ele>10.473351636901498</ele>
+        <time>1970-01-01T00:04:29Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99599576726399" lon="113.88610443947485">
+        <ele>10.468745569698513</ele>
+        <time>1970-01-01T00:04:30Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.9959851735729" lon="113.88609934526812">
+        <ele>10.465974382124841</ele>
+        <time>1970-01-01T00:04:31Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995973762384587" lon="113.88609352653982">
+        <ele>10.465229745954275</ele>
+        <time>1970-01-01T00:04:32Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995962578275034" lon="113.88608749797902">
+        <ele>10.466748016886413</ele>
+        <time>1970-01-01T00:04:33Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99595246782636" lon="113.88608199850601">
+        <ele>10.470580108463764</ele>
+        <time>1970-01-01T00:04:34Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99594347235608" lon="113.88607718852533">
+        <ele>10.476418247446418</ele>
+        <time>1970-01-01T00:04:35Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995935563654438" lon="113.8860729807048">
+        <ele>10.483513592742383</ele>
+        <time>1970-01-01T00:04:36Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995927663327986" lon="113.88606885596147">
+        <ele>10.490579689852893</ele>
+        <time>1970-01-01T00:04:37Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995918862307523" lon="113.88606418145407">
+        <ele>10.495711270719767</ele>
+        <time>1970-01-01T00:04:38Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995908868250147" lon="113.88605884414005">
+        <ele>10.496847281232476</ele>
+        <time>1970-01-01T00:04:39Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995898395802374" lon="113.88605394556157">
+        <ele>10.492559069767594</ele>
+        <time>1970-01-01T00:04:40Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995888839894878" lon="113.88605142561346">
+        <ele>10.481951666995883</ele>
+        <time>1970-01-01T00:04:41Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995880661557205" lon="113.88605219315954">
+        <ele>10.46543216239661</ele>
+        <time>1970-01-01T00:04:42Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995873170854853" lon="113.88605549423806">
+        <ele>10.444523421116173</ele>
+        <time>1970-01-01T00:04:43Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995864910917646" lon="113.88606017932209">
+        <ele>10.421495722606778</ele>
+        <time>1970-01-01T00:04:44Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99585498705902" lon="113.88606473923504">
+        <ele>10.398205814883113</ele>
+        <time>1970-01-01T00:04:45Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995844609306058" lon="113.88606718997346">
+        <ele>10.37677377089858</ele>
+        <time>1970-01-01T00:04:46Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995834960203204" lon="113.8860672694571">
+        <ele>10.358792850747705</ele>
+        <time>1970-01-01T00:04:47Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995826412683527" lon="113.88606642233152">
+        <ele>10.345003000460565</ele>
+        <time>1970-01-01T00:04:48Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995818478015188" lon="113.88606519725572">
+        <ele>10.334823279641569</ele>
+        <time>1970-01-01T00:04:49Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995810347366724" lon="113.8860642646735">
+        <ele>10.327248429879546</ele>
+        <time>1970-01-01T00:04:50Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995801964015453" lon="113.88606449488157">
+        <ele>10.320361221209168</ele>
+        <time>1970-01-01T00:04:51Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995793782825046" lon="113.88606643665202">
+        <ele>10.311786271631718</ele>
+        <time>1970-01-01T00:04:52Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995786646358777" lon="113.88607076563099">
+        <ele>10.29932058788836</ele>
+        <time>1970-01-01T00:04:53Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99578135576038" lon="113.88607745830332">
+        <ele>10.281500694341958</ele>
+        <time>1970-01-01T00:04:54Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995778253235784" lon="113.88608561203257">
+        <ele>10.258360294625163</ele>
+        <time>1970-01-01T00:04:55Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99577696416164" lon="113.8860939263788">
+        <ele>10.231085614301264</ele>
+        <time>1970-01-01T00:04:56Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995776218350166" lon="113.88610259019491">
+        <ele>10.201711003668606</ele>
+        <time>1970-01-01T00:04:57Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995774759560792" lon="113.88611326108811">
+        <ele>10.17265712376684</ele>
+        <time>1970-01-01T00:04:58Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99577218536946" lon="113.88612524137473">
+        <ele>10.1461524926126</ele>
+        <time>1970-01-01T00:04:59Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99576868644401" lon="113.88613627057094">
+        <ele>10.123464150354266</ele>
+        <time>1970-01-01T00:05:00Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995765175832783" lon="113.88614512477095">
+        <ele>10.10513954423368</ele>
+        <time>1970-01-01T00:05:01Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>85</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.9957626912422" lon="113.88615214125585">
+        <ele>10.091270204633474</ele>
+        <time>1970-01-01T00:05:02Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>85</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995760685959326" lon="113.88615928218506">
+        <ele>10.081637583673</ele>
+        <time>1970-01-01T00:05:03Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>85</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995758120914296" lon="113.88616726503581">
+        <ele>10.075617113150656</ele>
+        <time>1970-01-01T00:05:04Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>85</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995755078821258" lon="113.88617518569693">
+        <ele>10.072455286048353</ele>
+        <time>1970-01-01T00:05:05Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>85</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995752172597822" lon="113.88618264249625">
+        <ele>10.071339735761285</ele>
+        <time>1970-01-01T00:05:06Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>85</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99574936383951" lon="113.88618912208992">
+        <ele>10.071565326303244</ele>
+        <time>1970-01-01T00:05:07Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>85</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995746074820946" lon="113.88619488950458">
+        <ele>10.072183032520115</ele>
+        <time>1970-01-01T00:05:08Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>85</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995742937340843" lon="113.88620071542046">
+        <ele>10.072397046722472</ele>
+        <time>1970-01-01T00:05:09Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>85</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995741003351398" lon="113.88620664980947">
+        <ele>10.071902398020029</ele>
+        <time>1970-01-01T00:05:10Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>85</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99574068213377" lon="113.88621336613518">
+        <ele>10.070855509489775</ele>
+        <time>1970-01-01T00:05:11Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995742624769278" lon="113.88622123059588">
+        <ele>10.069507638923824</ele>
+        <time>1970-01-01T00:05:12Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995746680899494" lon="113.88623058259444">
+        <ele>10.068191445432603</ele>
+        <time>1970-01-01T00:05:13Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99575174001265" lon="113.88624105864771">
+        <ele>10.067205398343503</ele>
+        <time>1970-01-01T00:05:14Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995756939073416" lon="113.88625143257464">
+        <ele>10.066651017405093</ele>
+        <time>1970-01-01T00:05:15Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995762179532246" lon="113.88626173686971">
+        <ele>10.066381925716996</ele>
+        <time>1970-01-01T00:05:16Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995767543514965" lon="113.88627187475386">
+        <ele>10.066352808848023</ele>
+        <time>1970-01-01T00:05:17Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>89</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995773232403188" lon="113.88628178473336">
+        <ele>10.066855527460575</ele>
+        <time>1970-01-01T00:05:18Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>89</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995779342631625" lon="113.8862912264486">
+        <ele>10.068222134374082</ele>
+        <time>1970-01-01T00:05:19Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>89</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99578526508447" lon="113.88629908783807">
+        <ele>10.07054141908884</ele>
+        <time>1970-01-01T00:05:20Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>89</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995790750679426" lon="113.88630557249691">
+        <ele>10.073629069142044</ele>
+        <time>1970-01-01T00:05:21Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>89</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99579716985422" lon="113.88631193338098">
+        <ele>10.076977966353297</ele>
+        <time>1970-01-01T00:05:22Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>89</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995805245747544" lon="113.88631825182273">
+        <ele>10.080121790990233</ele>
+        <time>1970-01-01T00:05:23Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>88</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995814542653207" lon="113.88632476055272">
+        <ele>10.082736778073013</ele>
+        <time>1970-01-01T00:05:24Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>88</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995824580324147" lon="113.88633276251528">
+        <ele>10.084654684178531</ele>
+        <time>1970-01-01T00:05:25Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>88</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995834828833942" lon="113.88634303555754">
+        <ele>10.086438867263496</ele>
+        <time>1970-01-01T00:05:26Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995844495933728" lon="113.88635460565612">
+        <ele>10.088944006711245</ele>
+        <time>1970-01-01T00:05:27Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99585331713222" lon="113.88636579912286">
+        <ele>10.093024788424373</ele>
+        <time>1970-01-01T00:05:28Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99586155465984" lon="113.88637510788224">
+        <ele>10.099453650414944</ele>
+        <time>1970-01-01T00:05:29Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995870074745575" lon="113.8863820185306">
+        <ele>10.109355354681611</ele>
+        <time>1970-01-01T00:05:30Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99587941497339" lon="113.88638707912114">
+        <ele>10.123076234012842</ele>
+        <time>1970-01-01T00:05:31Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.9958884726891" lon="113.88639098062494">
+        <ele>10.140700825490057</ele>
+        <time>1970-01-01T00:05:32Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995896023347086" lon="113.88639400820884">
+        <ele>10.161989108659327</ele>
+        <time>1970-01-01T00:05:33Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995902295824305" lon="113.88639634684533">
+        <ele>10.186373010277748</ele>
+        <time>1970-01-01T00:05:34Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995908265588703" lon="113.88639835582829">
+        <ele>10.21272194571793</ele>
+        <time>1970-01-01T00:05:35Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99591337330865" lon="113.88639975411996">
+        <ele>10.239504046738148</ele>
+        <time>1970-01-01T00:05:36Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.9959172747142" lon="113.88640040444874">
+        <ele>10.265022637322545</ele>
+        <time>1970-01-01T00:05:37Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995920309363402" lon="113.88640042184376">
+        <ele>10.287774039432406</ele>
+        <time>1970-01-01T00:05:38Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99592229197893" lon="113.88639983251771">
+        <ele>10.30671990569681</ele>
+        <time>1970-01-01T00:05:39Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995923128392064" lon="113.88639855395651">
+        <ele>10.321660218760371</ele>
+        <time>1970-01-01T00:05:40Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.9959231899447" lon="113.88639675638228">
+        <ele>10.333005655556917</ele>
+        <time>1970-01-01T00:05:41Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995923019250082" lon="113.88639489712519">
+        <ele>10.341551656834781</ele>
+        <time>1970-01-01T00:05:42Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99592292807147" lon="113.88639349098025">
+        <ele>10.348130284808576</ele>
+        <time>1970-01-01T00:05:43Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995923105963588" lon="113.8863928067204">
+        <ele>10.353383243083954</ele>
+        <time>1970-01-01T00:05:44Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99592342234571" lon="113.88639279312437">
+        <ele>10.357578638009727</ele>
+        <time>1970-01-01T00:05:45Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995923841709008" lon="113.88639329150298">
+        <ele>10.360767501406372</ele>
+        <time>1970-01-01T00:05:46Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99592479120766" lon="113.88639454361265">
+        <ele>10.362864828668535</ele>
+        <time>1970-01-01T00:05:47Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99592645382443" lon="113.8863963475431">
+        <ele>10.363642618991435</ele>
+        <time>1970-01-01T00:05:48Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>90</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99592843933826" lon="113.8863980475588">
+        <ele>10.362933347001672</ele>
+        <time>1970-01-01T00:05:49Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>91</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99592998813252" lon="113.88639922147382">
+        <ele>10.360705945640802</ele>
+        <time>1970-01-01T00:05:50Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>91</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995930588665967" lon="113.88639985173947">
+        <ele>10.357251642271876</ele>
+        <time>1970-01-01T00:05:51Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>91</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995930464671034" lon="113.88640019316459">
+        <ele>10.353232754394412</ele>
+        <time>1970-01-01T00:05:52Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>91</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995929990858496" lon="113.88640023011021">
+        <ele>10.349592309445143</ele>
+        <time>1970-01-01T00:05:53Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>91</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995929207219653" lon="113.88639979666667">
+        <ele>10.34704964980483</ele>
+        <time>1970-01-01T00:05:54Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>91</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99592813105861" lon="113.88639875838624">
+        <ele>10.344595985487103</ele>
+        <time>1970-01-01T00:05:55Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>91</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99592688483974" lon="113.88639707562263">
+        <ele>10.346304184757173</ele>
+        <time>1970-01-01T00:05:56Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>91</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99592544005776" lon="113.88639493996328">
+        <ele>10.35047949012369</ele>
+        <time>1970-01-01T00:05:57Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>91</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99592391094339" lon="113.88639247195684">
+        <ele>10.358241638168693</ele>
+        <time>1970-01-01T00:05:58Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99592244823221" lon="113.88638975282679">
+        <ele>10.367819475010037</ele>
+        <time>1970-01-01T00:05:59Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995921402121045" lon="113.88638690104295">
+        <ele>10.380094180814922</ele>
+        <time>1970-01-01T00:06:00Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995920566669863" lon="113.8863840230237">
+        <ele>10.39623981807381</ele>
+        <time>1970-01-01T00:06:01Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99591964542538" lon="113.88638168789639">
+        <ele>10.415543199516833</ele>
+        <time>1970-01-01T00:06:02Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995918893968792" lon="113.88638028460169">
+        <ele>10.43599305395037</ele>
+        <time>1970-01-01T00:06:03Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995918851095507" lon="113.8863803813068">
+        <ele>10.456648267805576</ele>
+        <time>1970-01-01T00:06:04Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995919551999123" lon="113.88638259780197">
+        <ele>10.47803874220699</ele>
+        <time>1970-01-01T00:06:05Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>86</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995920317762977" lon="113.88638709888058">
+        <ele>10.497690187767148</ele>
+        <time>1970-01-01T00:06:06Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>88</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99592030023187" lon="113.88639441015134">
+        <ele>10.515908431261778</ele>
+        <time>1970-01-01T00:06:07Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>88</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995918799397185" lon="113.88640270226549">
+        <ele>10.532442009076476</ele>
+        <time>1970-01-01T00:06:08Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>88</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995916040891274" lon="113.88640894373206">
+        <ele>10.548671815544367</ele>
+        <time>1970-01-01T00:06:09Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>88</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99591438322327" lon="113.88641189844724">
+        <ele>10.564102962613106</ele>
+        <time>1970-01-01T00:06:10Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>88</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995915321919327" lon="113.8864121023068">
+        <ele>10.577646450139582</ele>
+        <time>1970-01-01T00:06:11Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>88</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995918793019733" lon="113.88641104559743">
+        <ele>10.589515578001738</ele>
+        <time>1970-01-01T00:06:12Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>88</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995923364281214" lon="113.88640956369103">
+        <ele>10.60074816364795</ele>
+        <time>1970-01-01T00:06:13Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>88</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995929005104454" lon="113.88640889761015">
+        <ele>10.612889451906085</ele>
+        <time>1970-01-01T00:06:14Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>88</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99593513029952" lon="113.88640941605335">
+        <ele>10.625492260791361</ele>
+        <time>1970-01-01T00:06:15Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>88</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995941224142324" lon="113.88641141869427">
+        <ele>10.63802662678063</ele>
+        <time>1970-01-01T00:06:16Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>88</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99594739579622" lon="113.88641493985466">
+        <ele>10.650871122255921</ele>
+        <time>1970-01-01T00:06:17Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>88</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99595386426657" lon="113.8864192074994">
+        <ele>10.662129134871066</ele>
+        <time>1970-01-01T00:06:18Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>88</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995960785123376" lon="113.88642433539556">
+        <ele>10.67045428790152</ele>
+        <time>1970-01-01T00:06:19Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>88</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99596777995214" lon="113.88643071053146">
+        <ele>10.674731985665858</ele>
+        <time>1970-01-01T00:06:20Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>88</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99597470060066" lon="113.88643782935854">
+        <ele>10.674793604761362</ele>
+        <time>1970-01-01T00:06:21Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>88</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995981073143103" lon="113.88644552530455">
+        <ele>10.671566385775805</ele>
+        <time>1970-01-01T00:06:22Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>88</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995986378417097" lon="113.88645477658724">
+        <ele>10.666826903820038</ele>
+        <time>1970-01-01T00:06:23Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995990396211507" lon="113.88646560631723">
+        <ele>10.662193053402007</ele>
+        <time>1970-01-01T00:06:24Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995994529305758" lon="113.88647863172724">
+        <ele>10.658550100401044</ele>
+        <time>1970-01-01T00:06:25Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>87</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.995998442279483" lon="113.88649254223466">
+        <ele>10.655150101520121</ele>
+        <time>1970-01-01T00:06:26Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>91</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996001634391423" lon="113.88650478131859">
+        <ele>10.65071989223361</ele>
+        <time>1970-01-01T00:06:27Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>91</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996004587818657" lon="113.88651505399939">
+        <ele>10.644472711719573</ele>
+        <time>1970-01-01T00:06:28Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>91</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996008192407658" lon="113.88652482134934">
+        <ele>10.636802224442363</ele>
+        <time>1970-01-01T00:06:29Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>91</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99601225620649" lon="113.88653389793194">
+        <ele>10.628432897850871</ele>
+        <time>1970-01-01T00:06:30Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>91</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996016478171406" lon="113.88654217048907">
+        <ele>10.620029943995178</ele>
+        <time>1970-01-01T00:06:31Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>93</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996020692412465" lon="113.88654971422386">
+        <ele>10.612191633321345</ele>
+        <time>1970-01-01T00:06:32Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>93</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.996024738262093" lon="113.88655664452624">
+        <ele>10.605184560641646</ele>
+        <time>1970-01-01T00:06:33Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>93</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="22.99602867518726" lon="113.8865632830448">
+        <ele>10.598491432145238</ele>
+        <time>1970-01-01T00:06:34Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>93</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
